@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>🏆 Mi Historial - ECOSYN</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Estilos específicos para la página de Historial */
+    .historial-list {
+        list-style: none;
+        padding: 0;
+        margin-top: 20px;
+    }
+    .historial-list li {
+        background-color: var(--color-bg-light);
+        padding: 15px;
+        margin-bottom: 10px;
+        border-radius: 8px;
+        border-left: 5px solid var(--color-primary);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 1.1em;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    }
+    .historial-item-details {
+        text-align: left;
+    }
+    .historial-item-date {
+        font-size: 0.8em;
+        color: #666;
+        display: block;
+    }
+    .puntos-badge {
+        background-color: var(--color-primary);
+        color: var(--color-white);
+        padding: 5px 10px;
+        border-radius: 50px;
+        font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="container">
+    <h1>Mi Historial de Clasificaciones</h1>
+    
+    <p>Puntos Totales: <strong id="puntos">0</strong></p>
+    
+    <div id="historial-loading">Cargando historial...</div>
+    <ul id="lista-historial" class="historial-list">
+      </ul>
+    
+    <div class="links">
+        <a href="camara.html" class="button-link">Clasificar de Nuevo</a>
+    </div>
+
+  </div>
+
+  <script src="js/historial.js"></script>
+</body>
+</html>

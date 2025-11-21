@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>📝 Registro - ECOSYN</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+  <div class="container">
+    <h1>Crear cuenta ECOSYN</h1>
+
+    <form id="formRegistro">
+      <div>
+        <label for="nombre">Nombre:</label>
+        <input id="nombre" type="text" required>
+      </div>
+
+      <div>
+        <label for="email">Email:</label>
+        <input id="email" type="email" required>
+      </div>
+
+      <div>
+        <label for="password">Contraseña:</label>
+        <input id="password" type="password" required minlength="6">
+      </div>
+
+      <button type="submit">Registrarme</button>
+    </form>
+
+    <p id="msg"></p>
+  </div>
+
+  <script>
+    document.getElementById("formRegistro").addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const nombreInput = document.getElementById("nombre");
+      const emailInput = document.getElementById("email");
+
+      const payload = {
+        nombre: nombreInput.value,
+        email: emailInput.value
+      };
+
+      // CORRECCIÓN: Uso de template literals (backticks) para enviar como Query Params
+      const res = await fetch(`http://127.0.0.1:8000/registrar?email=${payload.email}&nombre=${payload.nombre}`, {
+        method: "POST"
+      });
+      
+      const data = await res.json();
+      const msg = document.getElementById("msg");
+      
+      if (!res.ok) {
+        msg.textContent = data.detail;
+        msg.style.color = "var(--color-danger)";
+        return;
+      }
+
+      msg.textContent = "¡Registro exitoso! Redirigiendo...";
+      msg.style.color = "var(--color-primary)"; 
+
+      localStorage.setItem("ecosyn_email", payload.email); 
+      
+      setTimeout(() => {
+          window.location.href = "camara.html";
+      }, 1000); 
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,263 @@
+/* COLORES Y VARIABLES*/
+
+:root {
+    --color-primary: #4CAF50; /* Verde brillante (Principal para éxito/acción) */
+    --color-secondary: #8BC34A; /* Verde más claro */
+    --color-danger: #F44336; /* Rojo para errores */
+    --color-background: #f0f2f5; /* Fondo gris claro */
+    --color-text-dark: #333; /* Texto oscuro principal (NEGRO) */
+    --color-text-light: #fff; /* Texto claro (BLANCO) */
+    --color-dark-button: #333; /* Color para el fondo del botón oscuro */
+    --color-shadow: rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/*GENERAL Y TIPOGRAFÍA*/
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text-dark);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h1 {
+    color: var(--color-primary);
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+/* Contenedor principal para centrar el contenido */
+.container {
+    background-color: var(--color-text-light);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px var(--color-shadow);
+    width: 90%;
+    max-width: 450px;
+    margin: 20px auto;
+}
+
+/* Líneas divisorias */
+hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+
+/* FORMULARIOS E INPUTS*/
+
+form div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box; 
+}
+
+/* Mensajes de feedback (registro/login) */
+#msg {
+    text-align: center;
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+
+/* BOTONES (BUTTON y A.button-link)*/
+
+/* Estilo para los botones en formularios */
+button {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+    width: 100%; 
+}
+
+button:hover {
+    background-color: var(--color-secondary);
+}
+
+/* Estilo para los enlaces que funcionan como botones (usados en index.html) */
+.button-link {
+    display: block; 
+    padding: 12px 20px;
+    margin-bottom: 10px; 
+    border-radius: 8px; 
+    text-align: center;
+    text-decoration: none; 
+    font-weight: bold;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease; 
+}
+
+/* --- ESTILO SOLICITADO (ÚLTIMO): Botón Verde con Texto Oscuro --- */
+.button-link.green-dark-text {
+    background-color: var(--color-primary); /* Fondo verde principal */
+    color: var(--color-text-dark); /* Texto negro/oscuro */
+    border: 2px solid var(--color-text-dark); /* Borde oscuro para destacar */
+}
+
+.button-link.green-dark-text:hover {
+    background-color: var(--color-secondary); 
+    color: var(--color-text-dark); 
+    border-color: var(--color-text-dark); 
+}
+
+
+/* --- ESTILO ALTERNATIVO (Oscuro con Texto Verde) --- */
+.button-link.dark-green-text {
+    background-color: var(--color-dark-button); 
+    color: var(--color-primary); 
+    border: 2px solid var(--color-primary); 
+}
+
+.button-link.dark-green-text:hover {
+    background-color: #555; 
+    border-color: var(--color-secondary);
+    color: var(--color-secondary); 
+}
+
+
+/*CÁMARA Y CLASIFICACIÓN */
+
+#video, #canvas {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border: 3px solid var(--color-primary);
+    border-radius: 12px;
+    margin-bottom: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#capturar, #detener {
+    width: 48%; 
+    display: inline-block;
+    margin-top: 0;
+}
+
+#capturar {
+    background-color: var(--color-primary);
+}
+#detener {
+    background-color: var(--color-danger);
+}
+
+#resultado {
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: var(--color-text-light); 
+}
+
+/* Enlaces pequeños debajo del resultado */
+.links a {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+/*  HISTORIAL y RANKING (historial.html, admin.html)*/
+
+#puntos {
+    text-align: center;
+    font-size: 1.4em;
+    font-weight: bold;
+    color: var(--color-text-dark);
+    margin-bottom: 20px;
+}
+
+#listahistorial {
+    list-style: none;
+    padding: 0;
+}
+
+.historial-item {
+    background-color: var(--color-background);
+    border-left: 5px solid var(--color-primary);
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.historial-item-info {
+    flex-grow: 1;
+}
+
+.historial-item-puntos {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 50%; 
+    font-weight: bold;
+    font-size: 1em;
+    margin-left: 15px;
+}
+
+/* Estilos de Ranking (admin.html) */
+.ranking-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+.ranking-table th, .ranking-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+.ranking-table th {
+    background-color: var(--color-primary); 
+    color: white;
+    text-align: center;
+}
+.ranking-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+.ranking-table td:last-child {
+    font-weight: bold;
+    text-align: center;
+    color: var(--color-primary);
+}

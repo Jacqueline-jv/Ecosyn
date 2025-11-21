@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>👑 Admin - Ranking ECOSYN</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Estilos específicos para la tabla de ranking */
+    .ranking-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+    }
+    .ranking-table th, .ranking-table td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+    }
+    .ranking-table th {
+        background-color: var(--color-primary); /* Verde primario */
+        color: white;
+        text-align: center;
+    }
+    .ranking-table tr:nth-child(even) {
+        background-color: #f2f2f2;
+    }
+    /* Estilo para los puntos destacados */
+    .ranking-table td:last-child {
+        font-weight: bold;
+        text-align: center;
+        color: var(--color-primary);
+    }
+    .container {
+        max-width: 700px; /* Hacemos el contenedor un poco más ancho */
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="container">
+    <h1>Panel de Administración y Ranking Global</h1>
+    
+    <div id="loading">Cargando datos de usuarios...</div>
+    
+    <table class="ranking-table">
+      <thead>
+        <tr>
+          <th>#</th> <th>Nombre</th>
+          <th>Email</th>
+          <th>Puntos Totales</th>
+        </tr>
+      </thead>
+      <tbody id="ranking-body">
+        </tbody>
+    </table>
+    
+    <div class="links" style="margin-top: 20px;">
+        <a href="index.html" class="button-link">Volver al Inicio</a>
+    </div>
+
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

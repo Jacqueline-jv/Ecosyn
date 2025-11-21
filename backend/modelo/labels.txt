@@ -1,0 +1,6 @@
+plástico
+papel
+vidrio
+metal
+organico
+no reciclable

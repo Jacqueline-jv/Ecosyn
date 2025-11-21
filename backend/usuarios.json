@@ -1,0 +1,46 @@
+[
+    {
+        "email": "PRUEBA1@GMAIL.COM",
+        "nombre": "PRUEBA1",
+        "puntos": 3,
+        "historial": [
+            {
+                "fecha": "2025-11-19 15:11:18",
+                "clase": "metal",
+                "puntos": 1
+            },
+            {
+                "fecha": "2025-11-19 15:10:21",
+                "clase": "pl\u00e1stico",
+                "puntos": 1
+            },
+            {
+                "fecha": "2025-11-19 15:09:29",
+                "clase": "no reciclable",
+                "puntos": 0
+            },
+            {
+                "fecha": "2025-11-19 15:08:36",
+                "clase": "pl\u00e1stico",
+                "puntos": 1
+            },
+            {
+                "fecha": "2025-11-19 15:08:17",
+                "clase": "no reciclable",
+                "puntos": 0
+            }
+        ]
+    },
+    {
+        "email": "PRUEBA2@GMAIL.COM",
+        "nombre": "PRUEBA2",
+        "puntos": 1,
+        "historial": [
+            {
+                "fecha": "2025-11-19 15:13:26",
+                "clase": "papel",
+                "puntos": 1
+            }
+        ]
+    }
+]

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>📸 Clasificador - ECOSYN</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+</head>
+<body>
+
+  <div class="container">
+    <h1>Clasificador de Residuos ECOSYN</h1>
+
+    <video id="video" autoplay></video><br>
+
+    <div>
+        <button id="capturar">Tomar Foto</button>
+        <button id="detener">Cerrar Cámara</button>
+    </div>
+
+    <canvas id="canvas" width="300" height="300" style="display:none;"></canvas>
+
+    <p id="resultado">Esperando clasificación...</p>
+    
+    <hr style="width: 100%; margin: 20px 0; border: 0; border-top: 1px solid #ccc;">
+
+    <div class="links">
+        <a href="historial.html">Ver mi Historial (Puntos Totales)</a><br>
+        <a href="admin.html">Ver Ranking Global (Admin)</a>
+    </div>
+
+  </div>
+
+  <script src="js/camara.js"></script>
+</body>
+</html>
